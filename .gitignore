@@ -1,0 +1,8 @@
+*.pt
+/bus.jpg
+/.venv/
+/.cache/
+/.verification/
+/runs/
+__pycache__/
+*.pyc
